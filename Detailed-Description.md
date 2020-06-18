@@ -2,32 +2,30 @@
 
 ## PosTagger
 
-İngilizce pos tagging için kullanılan PosTagger'ı eğitmek için 
+To train the PosTagger which is used for English pos tagging 
 
 	void Train(PosTaggedCorpus corpus)
 	
-eğitilen PosTagger modelini kaydetmek için
+To save the trained PosTagger model
 
 	void SaveModel()
 	
-daha önce eğitilmiş bir PosTagger modelini yüklemek için
+To load an already trained PosTagger model
 
 	void LoadModel()
 	
-ve yeni eğitilmiş veya yüklenmiş bir PosTagger modelini kullanarak bir cümleyi taglemek için
+To tag a sentence, using a newly trained or loaded PosTagger model
 
 	Sentence PosTag(Sentence sentence)
 	
-metodu kullanılır.
-
-3 farklı PosTagger modeli desteklenmektedir. Rasgele bir tag ile kelimeleri taglemek için kullanılan
+3 different PosTagger models are supported: The one that is used to tag the sentences with a random tag
 
 	DummyPosTagger
 	
-o kelime için en çok kullanılan tag ile kelimeleri tagleyen
+the one that tags the word with the most used tag for a given word
 
 	NaivePosTagger
 	
-ve Hmm tabanlı bir eğitim yapıp buna göre kelimeleri tagleyen
+the one that does an Hmm based training and tags the words accordingly
 
 	HmmPosTagger
